@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/signupScrollView"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@drawable/wood_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:descendantFocusability="afterDescendants"
+        android:orientation="vertical"
+        android:paddingHorizontal="36dp"
+        android:paddingTop="50dp"
+        android:paddingBottom="60dp">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="189dp"
+            android:layout_height="143dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo" />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:layout_gravity="center"
+            android:layout_marginBottom="35dp" />
+
+        <!-- NAME -->
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full Name..."
+            android:textColor="@android:color/white"
+            android:textColorHint="#F5F5F5"
+            android:textSize="19sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:background="@drawable/underline_white"
+            android:backgroundTint="@null"
+            android:paddingBottom="6dp"/>
+
+        <!-- EMAIL -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:hint="Email ID..."
+            android:inputType="textEmailAddress"
+            android:textColor="@android:color/white"
+            android:textColorHint="#F5F5F5"
+            android:textSize="19sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:background="@drawable/underline_white"
+            android:backgroundTint="@null"
+            android:paddingBottom="6dp"/>
+
+        <!-- DOB -->
+        <EditText
+            android:id="@+id/etDOB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:hint="Date of Birth..."
+            android:focusable="false"
+            android:clickable="true"
+            android:textColor="@android:color/white"
+            android:textColorHint="#F5F5F5"
+            android:textSize="19sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:background="@drawable/underline_white"
+            android:backgroundTint="@null"
+            android:paddingBottom="6dp"/>
+
+        <!-- PASSWORD -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="60dp">
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:descendantFocusability="beforeDescendants"
+                android:layout_height="wrap_content"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:maxLength="8"
+                android:paddingStart="0dp"
+                android:paddingEnd="0dp"
+                android:textColor="@android:color/white"
+                android:textColorHint="#F5F5F5"
+                android:textSize="19sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:background="@android:color/transparent"/>
+
+            <ImageView
+                android:id="@+id/eyePassword"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/eye"/>
+        </RelativeLayout>
+
+        <!-- PASSWORD DASH -->
+        <LinearLayout
+            android:id="@+id/passwordStrength"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Password must be 6-8 characters"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginTop="6dp"
+            android:gravity="end"/>
+
+        <!-- CONFIRM PASSWORD -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp">
+
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="match_parent"
+                android:focusable="true"
+                android:focusableInTouchMode="true"
+                android:descendantFocusability="beforeDescendants"
+                android:layout_height="wrap_content"
+                android:hint="Confirm Password"
+                android:inputType="textPassword"
+                android:maxLength="8"
+                android:textColor="@android:color/white"
+                android:textColorHint="#F5F5F5"
+                android:paddingStart="0dp"
+                android:paddingEnd="0dp"
+                android:textSize="19sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:background="@android:color/transparent"/>
+
+            <ImageView
+                android:id="@+id/eyeConfirmPassword"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/eye"/>
+        </RelativeLayout>
+
+        <!-- CONFIRM PASSWORD DASH -->
+        <LinearLayout
+            android:id="@+id/confirmPasswordDash"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="4dp"/>
+            <View style="@style/dashBlack" android:layout_width="0dp" android:layout_weight="1"/>
+
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="20dp"/>
+
+        <!-- BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:background="@drawable/chalk_button"
+            app:backgroundTint="@null"
+            android:elevation="6dp"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

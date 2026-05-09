@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/wood_bg"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+
+        <!-- Login with Email+Password btn -->
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="363dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="80dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="center"
+            android:text="-Select Log-in Method-"
+            android:textAlignment="center"
+            android:textColor="@android:color/white"
+
+            android:textSize="30sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEmailLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/chalk_button"
+            app:backgroundTint="@null"
+            app:cornerRadius="14dp"
+            android:elevation="6dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:letterSpacing="0.03"
+            android:padding="12dp"
+            android:textSize="18sp"
+            android:text="Log-in with Emial"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- OR Text -->
+        <TextView
+            android:id="@+id/orText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OR"
+            android:textSize="26sp"
+            android:textColor="@android:color/white"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Google Sign In Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoogle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/chalk_button"
+            app:backgroundTint="@null"
+            app:cornerRadius="14dp"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:elevation="6dp"
+            android:letterSpacing="0.03"
+            android:text="Continue with Google"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:fontFamily="@font/poppins_semibold"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

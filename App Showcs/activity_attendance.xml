@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".AttendanceActivity">
+
+    <!-- ================= TOP BAR ================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <!-- 3 Dot Menu -->
+        <ImageView
+            android:id="@+id/btnMoreOptions"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:contentDescription="More Options"
+            android:padding="8dp"
+            android:src="@drawable/ic_more_vert" />
+
+        <!-- Class Name -->
+        <TextView
+            android:id="@+id/tvClassName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Class Name"
+            android:textColor="#000"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Date -->
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="@font/poppins_semibold"
+            android:padding="6dp"
+            android:text="17/06/2026"
+            android:textColor="#000"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <!-- ================= HEADER ROW ================= -->
+
+    <!-- ✅ SELECTION ACTION BAR (WHATSAPP STYLE) -->
+    <LinearLayout
+        android:id="@+id/selectionBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:background="#F44336"
+        android:visibility="gone">
+
+        <!-- Selected Count -->
+        <TextView
+            android:id="@+id/tvSelectedCount"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="0 Selected"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <!-- Delete Button -->
+        <TextView
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🗑 Delete"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:gravity="center_vertical"
+        android:background="#F5F5F5">
+
+        <!-- Roll -->
+        <TextView
+            android:id="@+id/headerRoll"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="40dp"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:text="Roll +"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:background="@drawable/header_box"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/headerName"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            android:layout_height="40dp"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:text="St Names +"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:background="@drawable/header_box"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Save -->
+        <TextView
+            android:id="@+id/headerSave"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:text="✔"
+            android:textSize="18sp"
+            android:textColor="#2E7D32"
+            android:background="@drawable/header_box"
+            android:visibility="gone"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Attendance -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1.5"
+            android:layout_height="40dp"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:text="Attendance"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:background="@drawable/header_box"
+            android:fontFamily="@font/poppins_semibold"/>
+
+        <!-- Percentage -->
+        <TextView
+            android:id="@+id/headerPercentage"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:text="%"
+            android:textSize="18sp"
+            android:textColor="#000"
+            android:background="@drawable/header_box"
+            android:fontFamily="@font/poppins_semibold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================= STUDENT PAGES ================= -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
