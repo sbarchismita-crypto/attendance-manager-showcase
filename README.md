@@ -1,2 +1,26 @@
-# attendance-manager-showcase
-Student Attendance Management Application using Java, xml, SQLite, Firebase and Firestore
+# Attendance Manager Application
+
+## Overview
+Attendance Manager is a student attendance management application developed to simplify attendance tracking and management.
+
+## Features
+- Student attendance tracking
+- Attendance percentage calculation
+- Student database management
+- Cloud and local database integration
+- User-friendly interface
+
+## Technologies Used
+- Java
+- xml
+- SQLite
+- Firebase
+- Firestore
+
+## Future Improvements
+- Web version integration
+- ios version integration
+- classroom system-> teacher + students version
+
+## Developer
+Archishmita Das
