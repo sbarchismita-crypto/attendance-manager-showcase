@@ -22,5 +22,12 @@ Attendance Manager is a student attendance management application developed to s
 - ios version integration
 - classroom system-> teacher + students version
 
+## Project Showcase
+This repository contains selected project files, UI layouts, and screenshots demonstrating the application structure and functionality.
+
+## Screenshots
+Screenshots of the application UI are included in this repository.
+
 ## Developer
-Archishmita Das
+Archishmita Dash
+B.Tech CSE Student
